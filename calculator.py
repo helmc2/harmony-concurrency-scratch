@@ -4,3 +4,11 @@ def add(a, b):
 
 def multiply(a, b):
     return a * b
+
+
+def clamp(value, low, high):
+    if value < low:
+        return low
+    if value > high:
+        return high
+    return value
